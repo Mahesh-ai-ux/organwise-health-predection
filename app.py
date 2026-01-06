@@ -141,3 +141,4 @@ if st.button("🔍 Predict Health Status"):
     </div>
     """, unsafe_allow_html=True)
 
+# End of app.py
